@@ -1,0 +1,39 @@
+# Virtual Environments
+.venv/
+venv/
+
+# Environment and Secrets
+.env
+
+# Vector DB & Local Storage
+chromadb_store/
+data/parent_store/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Corpus data never goes to GitHub: judgments are downloaded from Kaggle on the server
+Major Project Data/
+data/raw_judgments/*
+!data/raw_judgments/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/indexed_cases_metadata.json
+*.zip
+
+# Gemini free-tier guard state (per machine) and the cached LLM responses
+data/benchmarks/llm_cache.json
+data/benchmarks/llm_cache.tmp
+data/benchmarks/gemini_usage.json
+
+# Python Bytecode & Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Logs
+*.log
+data/logs/
+node_modules
